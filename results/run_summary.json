@@ -1,0 +1,48 @@
+{
+  "model": "Group A MLP-7",
+  "training_stage": "adam",
+  "random_seed": 42,
+  "data_file": "data\\synthetic_group_a.csv",
+  "final_rows": 32975,
+  "train_samples": 23082,
+  "val_samples": 4946,
+  "test_samples": 4947,
+  "total_trainable_params": 1232,
+  "adam_val_loss": 0.00011847257307780105,
+  "lbfgs_val_loss": 0.00011847355778348309,
+  "test_metrics": [
+    {
+      "dataset": "test",
+      "target": "Tpo",
+      "MSE": 0.026687791751764365,
+      "RMSE": 0.16336398547955533,
+      "R2": 0.9986983012512728,
+      "MAE": 0.13028330568476115,
+      "MaxAE": 0.6119350348958719,
+      "MBE": 0.0013427758066400055,
+      "RE_mean": 9.183154834475543e-06,
+      "RE_std": 0.004391298791238461
+    },
+    {
+      "dataset": "test",
+      "target": "omega_po",
+      "MSE": 0.003058567040657843,
+      "RMSE": 0.05530431303847687,
+      "R2": 0.999634965090107,
+      "MAE": 0.043862910617220634,
+      "MaxAE": 0.24311549438443822,
+      "MBE": -0.0015185773904714769,
+      "RE_mean": -0.005474691942367838,
+      "RE_std": 0.14572057418540088
+    }
+  ],
+  "total_time_seconds": 811.381593465805,
+  "device_used": "CPU",
+  "assumptions": [
+    "数据划分比例 70/15/15 属于复现假设（论文未公开）",
+    "MinMaxScaler 归一化到 [-1,1] 属于复现假设（论文未公开）",
+    "Xavier Uniform 权重初始化属于复现假设（论文未公开）",
+    "Adam + PyTorch LBFGS 训练方式属于复现假设（论文使用 MATLAB trainlm）",
+    "PyTorch LBFGS ≠ MATLAB trainlm"
+  ]
+}

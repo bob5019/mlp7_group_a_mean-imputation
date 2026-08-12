@@ -1,0 +1,105 @@
+{
+  "original_rows": 32975,
+  "original_columns": 9,
+  "columns": [
+    "Tpi",
+    "omega_pi",
+    "Tri",
+    "omega_ri",
+    "NDW",
+    "vpi",
+    "vri",
+    "Tpo",
+    "omega_po"
+  ],
+  "issues": [],
+  "nan_counts": {
+    "Tpi": 0,
+    "omega_pi": 0,
+    "Tri": 0,
+    "omega_ri": 0,
+    "NDW": 0,
+    "vpi": 0,
+    "vri": 0,
+    "Tpo": 0,
+    "omega_po": 0
+  },
+  "total_nan": 0,
+  "inf_count": 0,
+  "duplicate_rows": 0,
+  "range_violations": {},
+  "dropped_out_of_range_rows": 0,
+  "final_rows": 32975,
+  "final_columns": 9,
+  "dtypes": {
+    "Tpi": "float64",
+    "omega_pi": "float64",
+    "Tri": "float64",
+    "omega_ri": "float64",
+    "NDW": "float64",
+    "vpi": "float64",
+    "vri": "float64",
+    "Tpo": "float64",
+    "omega_po": "float64"
+  },
+  "basic_stats": {
+    "Tpi": {
+      "min": 24.000211,
+      "max": 39.99972,
+      "mean": 32.01338877746778,
+      "std": 4.615170309192595
+    },
+    "omega_pi": {
+      "min": 6.000159,
+      "max": 17.999925,
+      "mean": 12.01919403802881,
+      "std": 3.4616025222359696
+    },
+    "Tri": {
+      "min": 66.002289,
+      "max": 89.998848,
+      "mean": 77.98025479211523,
+      "std": 6.92495992971494
+    },
+    "omega_ri": {
+      "min": 6.000433,
+      "max": 17.999444,
+      "mean": 12.001233395724032,
+      "std": 3.4602363858200498
+    },
+    "NDW": {
+      "min": 6.000929,
+      "max": 41.998929,
+      "mean": 24.045171337619408,
+      "std": 10.411253995455658
+    },
+    "vpi": {
+      "min": 1.570052,
+      "max": 3.879995,
+      "mean": 2.7179107458680822,
+      "std": 0.668364836331291
+    },
+    "vri": {
+      "min": 0.390096,
+      "max": 5.879855,
+      "mean": 3.148422481304018,
+      "std": 1.5802841645440628
+    },
+    "Tpo": {
+      "min": 26.5084,
+      "max": 50.771918,
+      "mean": 38.10113595663381,
+      "std": 4.484865554286804
+    },
+    "omega_po": {
+      "min": 0.1,
+      "max": 14.228098,
+      "mean": 5.858343944867324,
+      "std": 2.9219804418486097
+    }
+  },
+  "data_file": "data\\synthetic_group_a.csv",
+  "drop_missing": false,
+  "drop_duplicates": false,
+  "drop_out_of_range": false
+}
